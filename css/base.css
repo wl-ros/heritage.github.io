@@ -1,0 +1,212 @@
+/* 全局变量（非遗风格：红+蓝+米白，传统与现代结合） */
+:root {
+    --primary-color: #DC2626; /* 主色：中国红（非遗氛围） */
+    --secondary-color: #2B3467; /* 辅助色：深蓝（沉稳大气） */
+    --tertiary-color: #F8F0E3; /*  tertiary色：米白（传统纸张质感） */
+    --background-color: #FAFAF5; /* 背景色：浅米黄（柔和不刺眼） */
+    --text-dark: #1E293B; /* 文字深色（清晰易读） */
+    --text-medium: #64748B; /* 文字中色（次要信息） */
+    --text-light: #FFFFFF; /* 文字浅色（白色背景） */
+    --border-color: #E2D9C8; /* 边框色（木纹质感） */
+    --border-radius: 8px; /* 圆角（现代柔和） */
+    --shadow: 0 4px 12px rgba(0,0,0,0.05); /* 阴影（轻微立体） */
+    --font-sans: "Microsoft YaHei", "Heiti SC", "Noto Serif SC", serif; /* 字体（衬线+无衬线结合，传统韵味） */
+}
+
+/* 全局重置 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-sans);
+    color: var(--text-dark);
+    background-color: var(--background-color);
+    line-height: 1.8;
+}
+
+a {
+    text-decoration: none;
+    color: var(--text-dark);
+    transition: all 0.3s ease;
+}
+
+a:hover {
+    color: var(--primary-color);
+}
+
+ul {
+    list-style: none;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* 按钮样式（传统纹样+现代圆角） */
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: var(--border-radius);
+    border: none;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 500;
+    background-image: linear-gradient(45deg, rgba(255,255,255,0.1), rgba(255,255,255,0));
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #B91C1C;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(220, 38, 38, 0.2);
+}
+
+.btn-secondary {
+    background-color: var(--secondary-color);
+    color: white;
+}
+
+.btn-secondary:hover {
+    background-color: #1E293B;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(43, 52, 103, 0.2);
+}
+
+.btn-outline {
+    background-color: transparent;
+    border: 1px solid var(--primary-color);
+    color: var(--primary-color);
+}
+
+.btn-outline:hover {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+/* 标题样式（传统下划线+现代排版） */
+.section-title {
+    text-align: center;
+    font-size: 2rem;
+    color: var(--secondary-color);
+    margin-bottom: 40px;
+    position: relative;
+    padding-bottom: 20px;
+    font-weight: bold;
+}
+
+.section-title::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 3px;
+    background-color: var(--primary-color);
+}
+
+.section-subtitle {
+    text-align: center;
+    font-size: 1.2rem;
+    color: var(--text-medium);
+    margin-bottom: 60px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* 卡片样式（传统边框+现代阴影） */
+.card {
+    background-color: rgb(241, 234, 221);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* 图片样式（圆角+渐变加载） */
+.img-box {
+    position: relative;
+    overflow: hidden;
+}
+
+.img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.img-box:hover img {
+    transform: scale(1.05);
+}
+
+.img-box::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(0,0,0,0), rgba(0,0,0,0.3));
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.img-box:hover::after {
+    opacity: 1;
+}
+
+/* 响应式基础配置 */
+@media (max-width: 992px) {
+    .section-title {
+        font-size: 1.8rem;
+    }
+
+    .section-subtitle {
+        font-size: 1.1rem;
+        margin-bottom: 40px;
+    }
+
+    .btn {
+        padding: 10px 20px;
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .section-title {
+        font-size: 1.5rem;
+        margin-bottom: 30px;
+    }
+
+    .section-subtitle {
+        font-size: 1rem;
+        margin-bottom: 30px;
+    }
+
+    .btn {
+        padding: 8px 16px;
+        font-size: 0.85rem;
+    }
+}

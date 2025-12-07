@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>土苗薪火·渝东南韵 - 技艺展示风采</title>
+    <!-- 共用样式 -->
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <!-- 专属样式 -->
+    <link rel="stylesheet" href="css/skill-craftsman.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <header id="header"></header>
+    <!-- 页面主体 -->
+    <main>
+        <!-- banner区域 -->
+        <section class="skill-banner">
+            <div class="banner-content">
+                <h1>匠心技艺风采</h1>
+                <p>探寻千年千年非遗工艺，致敬坚守匠心的传承者</p>
+            </div>
+        </section>
+
+        <!-- 主体内容：技艺展示 -->
+        <section class="main-content">
+            <div class="container">
+                <div class="content-wrapper">
+                    <!-- 左侧：技艺展示 -->
+                    <div class="skill-section">
+                        <!-- 技艺分类切换 -->
+                        <div class="skill-tabs">
+                            <button class="tab-btn active" data-skill="embroidery">苗绣</button>
+                            <button class="tab-btn" data-skill="weaving">织锦</button>
+                            <button class="tab-btn" data-skill="silver">苗银</button>
+                            <button class="tab-btn" data-skill="candle">花烛</button>
+                        </div>
+
+                        <!-- 苗绣详情 -->
+                        <div class="skill-detail">
+                            <div class="skill-panel active" id="embroidery-panel">
+                                <div class="skill-intro">
+                                    <h2>苗绣：针尖上的民族史诗</h2>
+                                    <div class="skill-section">
+                                        <h3>技艺溯源与流派分支</h3>
+                                        <p>苗绣历史可追溯至商周时期，其发展与苗族迁徙路线路线高度吻合。目前形成三大核心流派：
+                                        <ul class="skill-list">
+                                            <li><strong>黔东南派</strong>：以细密针脚与撞色搭配为特色，常用百鸟朝凤题材</li>
+                                            <li><strong>湘西派</strong>：黑底为基，线条刚劲，多表现狩猎场景与苗族古歌</li>
+                                            <li><strong>滇东北派</strong>：素色素雅，擅长几何纹组合，体现山地生活智慧</li>
+                                        </ul>
+                                        作为无文字民族的"活史书"，苗绣纹样记录了苗族先民的迁徙历程与部落传说。
+                                        </p>
+                                    </div>
+                                    
+                                    <div class="skill-section">
+                                        <h3>核心技法与工具详解</h3>
+                                        <div class="craft-cards">
+                                            <div class="craft-card">
+                                                <h4>打籽绣（核心技法）</h4>
+                                                <p><strong>工具</strong>：牛角针（粗）、蚕丝线、蜂蜡（固线）</p>
+                                                <p><strong>工序</strong>：
+                                                1. 生丝浸蜡增强硬度<br>
+                                                2. 以剪纸纹样为底固定于绣绷<br>
+                                                3. 绕线成籽后垂直钉缀，每平方厘米可达80-100粒籽
+                                                </p>
+                                            </div>
+                                            <div class="craft-card">
+                                                <h4>辫绣（盛装技法）</h4>
+                                                <p><strong>工具</strong>：钢针、五彩棉线、竹制绕线板</p>
+                                                <p><strong>工序</strong>：
+                                                1. 预先编织3-5股彩色辫带<br>
+                                                2. 沿纹样轮廓盘绕，每0.5cm钉一针固定<br>
+                                                3. 常用于衣袖、胸襟等醒目部位
+                                                </p>
+                                            </div>
+                                            <div class="craft-card">
+                                                <h4>平针绣（基础技法）</h4>
+                                                <p><strong>工具</strong>：细钢针、各色丝线、绣绷</p>
+                                                <p><strong>工序</strong>：
+                                                1. 单线稿图案轻描于布面<br>
+                                                2. 单针往复穿梭，针脚均匀排列<br>
+                                                3. 适用于大面积填充
+                                                </p>
+                                            </div>
+                                            <div class="craft-card">
+                                                <h4>锁绣（边缘技法）</h4>
+                                                <p><strong>工具</strong>：中号钢针、耐磨丝线</p>
+                                                <p><strong>工序</strong>：
+                                                1. 以锁链状针法形成连续线圈<br>
+                                                2. 线圈紧密连接，形成坚固边缘<br>
+                                                3. 常用于衣物边缘和纹样轮廓
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="skill-section">
+                                        <h3>纹样密码与文化隐喻</h3>
+                                        <p>苗绣纹样遵循"母传女、嫂传姑"的口传体系，核心纹样各有深意：
+                                        <div class="pattern-grid">
+                                            <div class="pattern-item">
+                                                <img data-src="assets/images/jiyishow/蝴蝶妈妈纹.png" alt="蝴蝶妈妈纹">
+                                                <p><strong>蝴蝶妈妈纹</strong>：苗族创世神话象征，代表生命起源</p>
+                                            </div>
+                                            <div class="pattern-item">
+                                                <img data-src="assets/images/jiyishow/迁徙河纹.png" alt="迁徙河纹">
+                                                <p><strong>迁徙河纹</strong>：波浪曲线记录先民渡黄河、长江的历程</p>
+                                            </div>
+                                        </div>
+                                        </p>
+                                    </div>
+
+                                    <div class="skill-section">
+                                        <h3>现代传承与创新</h3>
+                                        <p>当代苗绣传承人如张桂英等，将传统纹样转化为现代设计元素。2023年巴黎时装周上，苗绣与西装面料的结合作品引发国际关注。目前湘西已建立12个苗绣工坊，通过"订单+培训"模式带动2000余名妇女就业。</p>
+                                    </div>
+                                    
+                                    <div class="skill-meta">
+                                        <span><i class="icon-calendar"></i> 历史渊源：商周时期</span>
+                                        <span><i class="icon-area"></i> 核心产区：黔东南雷山县、湘西凤凰县</span>
+                                        <span><i class="icon-award"></i> 非遗级别：2006年国家级</span>
+                                    </div>
+                                    
+                                    <!-- 代表作品 -->
+                                    <div class="skill-works">
+                                        <h3 class="section-title">代表作品</h3>
+                                        <h4>传统类</h4>
+                                        <div class="works-grid">
+                                            <div class="work-card">
+                                                <img data-src="assets/images/jiyishow/苗绣百蝶图披肩.png" alt="苗绣百蝶图">
+                                                <div class="work-info">
+                                                    <h4>苗绣百蝶图披肩</h4>
+                                                    <p>采用打籽绣+辫绣复合工艺，耗时8个月完成，含108种蝴蝶形态</p>
+                                                </div>
+                                            </div>
+                                            <div class="work-card">
+                                                <img data-src="assets/images/jiyishow/苗族新娘盛装.png" alt="苗族盛装">
+                                                <div class="work-info">
+                                                    <h4>苗族新娘盛装</h4>
+                                                    <p>全套包含头饰、胸襟、围腰共12件，采用7种针法组合</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        
+                                        <h4>现代创新类</h4>
+                                        <div class="works-grid">
+                                            <div class="work-card">
+                                                <img data-src="assets/images/jiyishow/苗绣元素手包.png" alt="苗绣手包">
+                                                <div class="work-info">
+                                                    <h4>苗绣元素手包</h4>
+                                                    <p>结合现代皮革工艺，提取蝴蝶纹简化设计，适合日常搭配</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- 针法细节展示 -->
+                                    <div class="technique-detail">
+                                        <h3 class="section-title">针法细节展示</h3>
+                                        <div class="technique-grid">
+                                            <div class="technique-item">
+                                                <img data-src="assets/images/jiyishow/打籽绣细节.png" alt="打籽绣细节">
+                                                <p>打籽绣细节 - 立体籽点效果（放大20倍）</p>
+                                            </div>
+                                            <div class="technique-item">
+                                                <img data-src="assets/images/jiyishow/辫绣细节.png" alt="辫绣细节">
+                                                <p>辫绣细节 - 辫带盘绕效果（局部特写）</p>
+                                            </div>
+                                            <div class="technique-item">
+                                                <img data-src="assets/images/jiyishow/平针绣细节.png" alt="平针绣细节">
+                                                <p>平针绣细节 - 均匀排列的针脚效果</p>
+                                            </div>
+                                        </div>
+                                        <!-- 在skill-craftsman.html的.technique-grid中添加 -->
+                                            <div class="technique-item">
+                                                <img data-src="assets/images/jiyishow/锁绣细节.png" alt="锁绣细节">
+                                                <p>锁绣细节 - 锁链状连续线圈效果（边缘加固特写）</p>
+                                            </div>
+                                         </div>
+                                </div>
+                            </div>
+
+                            <!-- 织锦详情 -->
+                            <div class="skill-panel" id="weaving-panel">
+                                <div class="skill-intro">
+                                    <h2>土家族织锦：西兰卡普的经纬密码</h2>
+                                    <div class="skill-section">
+                                        <h3>技艺溯源与织造工具</h3>
+                                        <p>土家族织锦"西兰卡普"源于春秋战国时期的"賨布"，汉代被列为贡品。传统织造依赖原始腰机，核心工具包括：
+                                        <ul class="skill-list">
+                                            <li><strong>腰机</strong>：由木框、竹筘、踏杆组成，无固定机架，以匠人腰部为支撑点</li>
+                                            <li><strong>挑刀</strong>：牛角制成，长15cm，用于挑压经线形成织口</li>
+                                            <li><strong>彩线筒</strong>：竹制，直径3cm，盛放不同颜色的纬线</li>
+                                            <li><strong>综线杆</strong>：控制经线开合的关键部件，最多可达12根</li>
+                                            <li><strong>木梳</strong>：用于压实纬线，保证织物紧密</li>
+                                        </ul>
+                                        </p>
+                                    </div>
+                                    
+                                    <div class="skill-section">
+                                        <h3>"通经断纬"核心工艺</h3>
+                                        <p>区别于普通织物的通纬织造，西兰卡普采用"通经断纬"技法，步骤分解：
+                                        <ol class="skill-list">
+                                            <li><strong>经线准备</strong>：将棉纱染成深蓝、黑色，经水煮脱浆后固定于腰机</li>
+                                            <li><strong>挑花起纹</strong>：按"数纱记纹"口诀，用挑刀挑起对应经线形成织口</li>
+                                            <li><strong>断纬显色</strong>：根据图案需求，局部嵌入彩色纬线（每段仅3-5cm）</li>
+                                            <li><strong>紧纬定型</strong>：用木梳压实纬线，每平方厘米经密达36根</li>
+                                        </ol>
+                                        一件2米长的被面需重复上述步骤上万次，耗时约3个月。
+                                        </p>
+                                    </div>
+                                    
+                                    <div class="skill-section">
+                                        <h3>纹样体系与文化记忆</h3>
+                                        <p>西兰卡普纹样分为三大类：
+                                        <div class="pattern-grid">
+                                            <div class="pattern-item">
+                                                <img data-src="assets/images/jiyishow/四十八勾.png" alt="四十八勾">
+                                                <p><strong>四十八勾</strong>：由48个对称勾纹组成，象征土家族48个姓氏团结</p>
+                                            </div>
+                                            <div class="pattern-item">
+                                                <img data-src="assets/images/jiyishow/万字纹.png" alt="万字纹">
+                                                <p><strong>万字纹</strong>：连续"卍"字象征子孙绵延，常见于婚庆被面</p>
+                                            </div>
+                                            <div class="pattern-item">
+                                                <img data-src="assets/images/jiyishow/动物纹.png" alt="动物纹">
+                                                <p><strong>动物纹</strong>：以白虎、锦鸡为原型，体现土家族图腾崇拜</p>
+                                            </div>
+                                        </div>
+                                        </p>
+                                    </div>
+
+                                    <div class="skill-meta">
+                                        <span><i class="icon-calendar"></i> 历史渊源：春秋战国时期</span>
+                                        <span><i class="icon-area"></i> 核心产区：湖南龙山、重庆酉阳</span>
+                                        <span><i class="icon-award"></i> 非遗级别：2006年国家级</span>
+                                    </div>
+                                    
+                                    <!-- 代表作品 -->
+                                    <div class="skill-works">
+                                        <h3 class="section-title">代表作品</h3>
+                                        <div class="works-grid">
+                                            <div class="work-card">
+                                                <img data-src="assets/images/jiyishow/四十八勾被面.png" alt="四十八勾被面">
+                                                <div class="work-info">
+                                                    <h4>四十八勾传统被面</h4>
+                                                    <p>采用"通经断纬"技法，包含12种彩色纬线，传统婚庆必备</p>
+                                                </div>
+                                            </div>
+                                            <div class="work-card">
+                                                <img data-src="assets/images/jiyishow/西兰卡普装饰画.png" alt="现代装饰画">
+                                                <div class="work-info">
+                                                    <h4>西兰卡普装饰画</h4>
+                                                    <p>提取传统纹样重构，采用棉麻混纺材料，适合现代家居装饰</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- 苗银详情 -->
+                            <div class="skill-panel" id="silver-panel">
+                                <div class="skill-intro">
+                                    <h2>苗银：金属上的图腾信仰</h2>
+                                    <div class="skill-section">
+                                        <h3>技艺特点与工艺流程</h3>
+                                        <p>苗银工艺以其精湛的锻打、錾刻、焊接技艺闻名，整套流程包括：
+                                        <ul class="skill-list">
+                                            <li><strong>矿石冶炼</strong>：将银矿石经高温熔炼提纯，得到99%纯银</li>
+                                            <li><strong>锻打塑形</strong>：反复锻打使银片延展，最薄可达0.1mm</li>
+                                            <li><strong>錾镂空</strong>：用特制刻刀在银片上雕刻花纹，精度达0.5mm</li>
+                                            <li><strong>焊接组合</strong>：用银焊料将各部件连接，接缝误差不超过0.2mm</li>
+                                            <li><strong>表面处理</strong>：用酸液清洗后，再用草木灰抛光</li>
+                                        </ul>
+                                        </p>
+                                    </div>
+                                    
+                                    <div class="skill-section">
+                                        <h3>代表性纹样与器物</h3>
+                                        <p>苗银器物按用途可分为三大类：
+                                        <div class="pattern-grid">
+                                            <div class="pattern-item">
+                                                <img data-src="assets/images/jiyishow/苗族银冠.png" alt="头饰">
+                                                <p><strong>苗族银冠</strong>：重达1-3公斤，装饰有龙凤、蝴蝶等纹样</p>
+                                            </div>
+                                            <div class="pattern-item">
+                                                <img data-src="assets/images/jiyishow/百鸟朝凤项圈.png" alt="项圈">
+                                                <p><strong>百鸟朝凤项圈</strong>：由108个银铃组成，行走时发出清脆声响</p>
+                                            </div>
+                                            <div class="pattern-item">
+                                                <img data-src="assets/images/jiyishow/生活器具类.png" alt="生活器具">
+                                                <p><strong>生活器具类</strong>：银碗、银筷、银酒具等，兼具实用与装饰性</p>
+                                            </div>
+                                        </div>
+                                        </p>
+                                    </div>
+
+                                    <div class="skill-meta">
+                                        <span><i class="icon-calendar"></i> 历史渊源：汉代</span>
+                                        <span><i class="icon-area"></i> 核心产区：贵州雷山、台江</span>
+                                        <span><i class="icon-award"></i> 非遗级别：2008年国家级</span>
+                                    </div>
+                                    
+                                    <!-- 代表作品 -->
+                                    <div class="skill-works">
+                                        <h3 class="section-title">代表作品</h3>
+                                        <div class="works-grid">
+                                            <div class="work-card">
+                                                <img data-src="assets/images/jiyishow/苗族新娘银冠.png" alt="苗族银冠">
+                                                <div class="work-info">
+                                                    <h4>苗族新娘银冠</h4>
+                                                    <p>高38cm，含999纯银3.2kg，装饰有12只凤凰和36朵银花</p>
+                                                </div>
+                                            </div>
+                                            <div class="work-card">
+                                                <img data-src="assets/images/jiyishow/长命百岁银锁.png" alt="银锁">
+                                                <div class="work-info">
+                                                    <h4>长命百岁银锁</h4>
+                                                    <p>采用镂空雕刻工艺，正面为麒麟送子图案，背面刻有吉祥符咒</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- 花烛详情 -->
+                            <div class="skill-panel" id="candle-panel">
+                                <div class="skill-intro">
+                                    <h2>花烛：烛火中的吉祥寓意</h2>
+                                    <div class="skill-section">
+                                        <h3>传统配方与制作工艺</h3>
+                                        <p>花烛是土家族婚庆必备品，其制作工艺独特：
+                                        <ul class="skill-list">
+                                            <li><strong>烛芯制作</strong>：选用三年生芦苇杆，去皮后浸桐油七七四十九天</li>
+                                            <li><strong>烛体原料</strong>：以牛油、蜂蜡为基，按7:3比例混合，加入松烟调色</li>
+                                            <li><strong>多层浇注</strong>：每次浇注厚度不超过2mm，需自然冷却8小时</li>
+                                            <li><strong>表面彩绘</strong>：用矿物颜料手绘龙凤、花鸟图案，再涂一层清蜡保护</li>
+                                        </ul>
+                                        </p>
+                                    </div>
+                                    
+                                    <div class="skill-section">
+                                        <h3>文化象征与应用场景</h3>
+                                        <p>花烛在土家族文化中具有多重意义：
+                                        <div class="pattern-grid">
+                                            <div class="pattern-item">
+                                                <img data-src="assets/images/jiyishow/婚庆花烛.png" alt="婚庆花烛">
+                                                <p><strong>婚庆花烛</strong>：一对重约2kg，需燃烧三天三夜，象征婚姻长久</p>
+                                            </div>
+                                            <div class="pattern-item">
+                                                <img data-src="assets/images/jiyishow/节日花烛.png" alt="节日花烛">
+                                                <p><strong>节日花烛</strong>：用于春节、摆手节等，祈求来年风调雨顺</p>
+                                            </div>
+                                        </div>
+                                        </p>
+                                    </div>
+
+                                    <div class="skill-meta">
+                                        <span><i class="icon-calendar"></i> 历史渊源：唐代</span>
+                                        <span><i class="icon-area"></i> 核心产区：湖北恩施、重庆秀山</span>
+                                        <span><i class="icon-award"></i> 非遗级别：2011年省级</span>
+                                    </div>
+                                    
+                                    <!-- 代表作品 -->
+                                    <div class="skill-works">
+                                        <h3 class="section-title">代表作品</h3>
+                                        <div class="works-grid">
+                                            <div class="work-card">
+                                                <img data-src="assets/images/jiyishow/龙凤花烛.png" alt="龙凤花烛">
+                                                <div class="work-info">
+                                                    <h4>龙凤呈祥花烛</h4>
+                                                    <p>高60cm，直径15cm，烛体绘有龙凤呈祥图案，婚庆专用</p>
+                                                </div>
+                                            </div>
+                                            <div class="work-card">
+                                                <img data-src="assets/images/jiyishow/四季花烛.png" alt="四季平安烛">
+                                                <div class="work-info">
+                                                    <h4>四季平安烛</h4>
+                                                    <p>一套四只，分别绘有春夏秋冬四季花卉，寓意四季平安</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer id="footer"></footer>
+
+    <script>
+        // 技艺标签切换功能
+        document.addEventListener('DOMContentLoaded', function() {
+            const tabBtns = document.querySelectorAll('.tab-btn');
+            const skillPanels = document.querySelectorAll('.skill-panel');
+            
+            tabBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    // 移除所有活跃状态
+                    tabBtns.forEach(b => b.classList.remove('active'));
+                    skillPanels.forEach(panel => panel.classList.remove('active'));
+                    
+                    // 添加当前活跃状态
+                    this.classList.add('active');
+                    const skill = this.getAttribute('data-skill');
+                    document.getElementById(`${skill}-panel`).classList.add('active');
+                });
+            });
+
+            // 针法细节图缩放效果
+            const techniqueItems = document.querySelectorAll('.technique-item img');
+            techniqueItems.forEach(item => {
+                item.addEventListener('mouseenter', function() {
+                    this.style.transform = 'scale(1.05)';
+                    this.style.transition = 'transform 0.3s ease';
+                });
+                
+                item.addEventListener('mouseleave', function() {
+                    this.style.transform = 'scale(1)';
+                });
+            });
+        });
+        // 页面加载时根据锚点切换面板
+        window.onload = function() {
+            // 1. 清除可能的锚点影响（防止浏览器自动跳转）
+            if (window.location.hash) {
+                window.location.hash = ''; // 移除URL中的#锚点
+            }
+
+            // 2. 通过URL参数激活对应技艺
+            const params = new URLSearchParams(window.location.search);
+            const skill = params.get('skill');
+            if (skill) {
+                document.querySelectorAll('.tab-btn, .skill-panel').forEach(el => {
+                    el.classList.remove('active');
+                });
+                document.getElementById(`${skill}-panel`).classList.add('active');
+                document.querySelector(`.tab-btn[data-skill="${skill}"]`).classList.add('active');
+            }
+
+            // 3. 强制页面滚动到顶部（核心）
+            window.scrollTo({ top: 0, behavior: 'auto' }); // 用auto确保立即跳转，无动画延迟
+                        // 图片懒加载实现
+            const lazyImages = document.querySelectorAll('img[data-src]');
+            const imageObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const img = entry.target;
+                        img.src = img.dataset.src;
+                        img.removeAttribute('data-src');
+                        observer.unobserve(img);
+                    }
+                });
+            });
+
+            lazyImages.forEach(img => {
+                imageObserver.observe(img);
+            });
+        };
+    </script>
+        <!-- 页脚 -->
+    <footer id="footer"></footer>
+
+    <!-- 引入JS -->
+    <script src="js/utils.js"></script>
+    <script src="js/common.js"></script>
+</body>
+</html>

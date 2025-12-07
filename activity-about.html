@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>土苗薪火·渝东南韵 - 活动动态·关于我们</title>
+    <!-- 共用样式 -->
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <!-- 专属样式 -->
+    <link rel="stylesheet" href="css/activity-about.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <header id="header"></header>
+
+    <!-- 页面主体 -->
+    <main>
+        <!-- banner区域 -->
+        <section class="activity-banner">
+            <div class="banner-content">
+                <h1>活动动态·关于我们</h1>
+                <p>参与非遗活动，了解平台故事，共筑文化传承之路</p>
+            </div>
+        </section>
+
+        <!-- 主体内容：活动动态 + 关于我们 -->
+        <section class="main-content">
+            <div class="container">
+                <div class="content-wrapper">
+                    <!-- 左侧：活动动态 -->
+                    <div class="activity-section">
+                        <h3 class="section-title">活动动态</h3>
+
+                        <!-- 活动筛选 -->
+                        <div class="activity-filter">
+                            <button class="filter-btn active" data-type="all">全部活动</button>
+                            <button class="filter-btn" data-type="upcoming">活动预告</button>
+                            <button class="filter-btn" data-type="ongoing">进行中</button>
+                            <button class="filter-btn" data-type="past">往期回顾</button>
+                        </div>
+
+                        <!-- 活动列表 -->
+                        <div class="activity-list" id="activity-container">
+                            <!-- 活动1：活动预告 -->
+                            <div class="activity-card" data-type="upcoming">
+                                <div class="activity-img">
+                                    <img data-src="images/activities/activity1.jpg" alt="非遗技艺体验日">
+                                    <span class="activity-tag">活动预告</span>
+                                </div>
+                                <div class="activity-info">
+                                    <h4>2024年土家族织锦技艺体验日</h4>
+                                    <div class="activity-meta">
+                                        <span><i class="icon-calendar"></i> 2024-12-15 09:00-16:00</span>
+                                        <span><i class="icon-location"></i> 湘西永顺县织锦传习所</span>
+                                        <span><i class="icon-people"></i> 限30人</span>
+                                    </div>
+                                    <p class="activity-desc">邀请织锦省级传承人李桂芳现场授课，带你体验"通经断纬"的神奇工艺，亲手制作小型织锦挂件，感受传统技艺的独特魅力。</p>
+                                    <button class="btn btn-outline view-activity-detail" data-id="1">查看详情</button>
+                                </div>
+                            </div>
+
+                            <!-- 活动2：进行中 -->
+                            <div class="activity-card" data-type="ongoing">
+                                <div class="activity-img">
+                                    <img data-src="images/activities/activity2.jpg" alt="苗绣作品展">
+                                    <span class="activity-tag ongoing">进行中</span>
+                                </div>
+                                <div class="activity-info">
+                                    <h4>"针尖上的史诗"苗绣精品展</h4>
+                                    <div class="activity-meta">
+                                        <span><i class="icon-calendar"></i> 2024-11-01 至 2024-12-01</span>
+                                        <span><i class="icon-location"></i> 湘西州民族文化园展览馆</span>
+                                        <span><i class="icon-free"></i> 免费参观</span>
+                                    </div>
+                                    <p class="activity-desc">展出王金花等多位苗绣传承人的精品力作，包括百蝶图、龙凤呈祥等经典作品，同时设置互动体验区，让观众近距离感受苗绣技艺。</p>
+                                    <button class="btn btn-outline view-activity-detail" data-id="2">查看详情</button>
+                                </div>
+                            </div>
+
+                            <!-- 活动3：往期回顾 -->
+                            <div class="activity-card" data-type="past">
+                                <div class="activity-img">
+                                    <img data-src="images/activities/activity3.jpg" alt="苗银锻造 workshop">
+                                    <span class="activity-tag past">往期回顾</span>
+                                </div>
+                                <div class="activity-info">
+                                    <h4>苗银锻造技艺 workshop</h4>
+                                    <div class="activity-meta">
+                                        <span><i class="icon-calendar"></i> 2024-10-20 圆满结束</span>
+                                        <span><i class="icon-location"></i> 黔东南凯里市银饰工坊</span>
+                                        <span><i class="icon-people"></i> 25人参与</span>
+                                    </div>
+                                    <p class="activity-desc">由苗银国家级传承人张世华亲自指导，参与者学习了苗银基础锻造工艺，亲手制作了苗银戒指，活动获得了参与者的一致好评。</p>
+                                    <button class="btn btn-outline view-activity-detail" data-id="3">查看详情</button>
+                                </div>
+                            </div>
+
+                            <!-- 活动4：活动预告 -->
+                            <div class="activity-card" data-type="upcoming">
+                                <div class="activity-img">
+                                    <img data-src="images/activities/activity4.jpg" alt="非遗文化节">
+                                    <span class="activity-tag">活动预告</span>
+                                </div>
+                                <div class="activity-info">
+                                    <h4>2025年湘西非遗文化节</h4>
+                                    <div class="activity-meta">
+                                        <span><i class="icon-calendar"></i> 2025-01-10 至 2025-01-15</span>
+                                        <span><i class="icon-location"></i> 湘西州文化广场</span>
+                                        <span><i class="icon-free"></i> 免费参与</span>
+                                    </div>
+                                    <p class="activity-desc">集合苗绣、织锦、苗银、花烛等多项非遗技艺展示，设置传承人现场表演、非遗产品展销、互动体验等多个环节，打造沉浸式非遗文化盛宴。</p>
+                                    <button class="btn btn-outline view-activity-detail" data-id="4">查看详情</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 更多活动按钮 -->
+                        <div class="load-more">
+                            <button class="btn btn-primary" id="load-more-activities">加载更多活动</button>
+                        </div>
+                    </div>
+
+                    <!-- 右侧：关于我们 -->
+                    <div class="about-section">
+                        <h3 class="section-title">关于我们</h3>
+
+                        <!-- 平台简介 -->
+                        <div class="about-card">
+                            <h4 class="about-title">平台简介</h4>
+                            <div class="about-content">
+                                <p>"土苗薪火·渝东南韵"是非遗文化传承与创新平台，成立于2020年，致力于土家族、苗族等少数民族非遗技艺的保护、传承与推广。</p>
+                                <p>我们整合了苗绣、织锦、苗银、花烛等多项非遗资源，搭建了集技艺展示、非遗产品销售、文化活动策划于一体的综合性服务平台。</p>
+                                <p>通过线上线下相结合的方式，我们让更多人了解非遗、喜爱非遗、参与非遗传承，助力非遗文化在新时代焕发新的生机与活力。</p>
+                            </div>
+                        </div>
+
+                        <!-- 使命愿景 -->
+                        <div class="about-card">
+                            <h4 class="about-title">使命愿景</h4>
+                            <div class="about-content">
+                                <div class="mission-vision">
+                                    <div class="mission">
+                                        <h5>我们的使命</h5>
+                                        <p>保护非遗技艺，传承民族文化，赋能手艺人发展，让非遗走进现代生活。</p>
+                                    </div>
+                                    <div class="vision">
+                                        <h5>我们的愿景</h5>
+                                        <p>成为国内领先的少数民族非遗文化传承平台，让非遗文化在全球范围内传播与发展。</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 联系我们 -->
+                        <div class="about-card">
+                            <h4 class="about-title">联系我们</h4>
+                            <div class="about-content">
+                                <div class="contact-info">
+                                    <div class="contact-item">
+                                        <i class="icon-phone"></i>
+                                        <div class="contact-text">
+                                            <span>联系电话</span>
+                                            <span>0743-1234567</span>
+                                        </div>
+                                    </div>
+                                    <div class="contact-item">
+                                        <i class="icon-email"></i>
+                                        <div class="contact-text">
+                                            <span>电子邮箱</span>
+                                            <span>tumiaoxinhuo@163.com</span>
+                                        </div>
+                                    </div>
+                                    <div class="contact-item">
+                                        <i class="icon-location"></i>
+                                        <div class="contact-text">
+                                            <span>办公地址</span>
+                                            <span>湖南省湘西土家族苗族自治州吉首市文化西路123号</span>
+                                        </div>
+                                    </div>
+                                    <div class="contact-item">
+                                        <i class="icon-wechat"></i>
+                                        <div class="contact-text">
+                                            <span>微信小程序</span>
+                                            <span>土苗薪火·渝东南韵非遗平台</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 合作咨询 -->
+                        <div class="about-card">
+                            <h4 class="about-title">合作咨询</h4>
+                            <div class="about-content">
+                                <form id="cooperation-form" class="cooperation-form">
+                                    <div class="form-group">
+                                        <label for="coop-name">姓名/机构名称</label>
+                                        <input type="text" id="coop-name" required placeholder="请输入您的姓名或机构名称">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="coop-phone">联系电话</label>
+                                        <input type="tel" id="coop-phone" required placeholder="请输入您的联系电话">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="coop-type">合作类型</label>
+                                        <select id="coop-type" required>
+                                            <option value="">请选择合作类型</option>
+                                            <option value="activity">活动合作</option>
+                                            <option value="product">产品销售</option>
+                                            <option value="media">媒体合作</option>
+                                            <option value="other">其他合作</option>
+                                        </select>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="coop-message">合作留言</label>
+                                        <textarea id="coop-message" rows="3" required placeholder="请简要描述您的合作需求"></textarea>
+                                    </div>
+                                    <button type="submit" class="btn btn-primary submit-coop">提交咨询</button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer id="footer"></footer>
+
+    <!-- 引入JS -->
+    <script src="js/utils.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/activity-about.js"></script>
+</body>
+</html>

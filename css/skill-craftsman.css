@@ -1,0 +1,368 @@
+/* banner区域 */
+.skill-banner {
+    height: 380px;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('../images/skills/skill-banner.jpg') center center no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+
+.banner-content h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    font-family: "Noto Serif SC", serif;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+.banner-content p {
+    font-size: 1.2rem;
+    max-width: 800px;
+    line-height: 1.8;
+}
+
+/* 主体内容 */
+.main-content {
+    padding: 60px 0;
+    background-color: var(--background-color);
+}
+
+.content-wrapper {
+    display: flex;
+    gap: 40px;
+}
+
+/* 左侧：技艺展示 */
+.skill-section {
+    flex: 2;
+    background-color: white;
+    border-radius: var(--border-radius);
+    border: 1px solid var(--border-color);
+    box-shadow: var(--shadow);
+    overflow: hidden;
+    padding: 20px 15px; /* 添加内边距 */
+    margin-bottom: 25px; /* 增加段落间距 */
+}
+
+/* 技艺标签标签切换 */
+.skill-tabs {
+    display: flex;
+    background-color: var(--tertiary-color);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.tab-btn {
+    padding: 15px 25px;
+    background: none;
+    border: none;
+    font-size: 1.1rem;
+    color: var(--text-dark);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: center;
+    flex: 1;
+    position: relative;
+    overflow: hidden;
+}
+
+.tab-btn.active {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.tab-btn:hover:not(.active) {
+    background-color: #f0f0f0;
+}
+
+.tab-btn::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--primary-color);
+    transition: width 0.3s ease;
+}
+
+.tab-btn:hover::after {
+    width: 100%;
+}
+
+/* 技艺详情 */
+.skill-detail {
+    padding: 30px;
+}
+
+.skill-panel {
+    display: none;
+}
+
+.skill-panel.active {
+    display: block;
+}
+
+.skill-intro h2 {
+    font-size: 1.6rem;
+    color: var(--secondary-color);
+    margin-bottom: 15px;
+    font-family: "Noto Serif SC", serif;
+    text-shadow: 0 1px 2px rgba(0,0,0,0.1);
+}
+
+.skill-intro p {
+    font-size: 1rem;
+    color: var(--text-dark);
+    line-height: 1.8;
+    margin-bottom: 15px;
+    word-wrap: break-word; /* 防止文字溢出修复 */
+}
+
+.skill-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin: 20px 0 30px;
+    padding-top: 20px;
+    border-top: 1px dashed var(--border-color);
+}
+
+.skill-meta span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.95rem;
+    color: var(--text-medium);
+}
+
+.skill-meta i {
+    color: var(--primary-color);
+}
+
+/* 代表作品 */
+.skill-works {
+    margin: 40px 0;
+}
+
+.works-grid {
+  display: grid; /* 补充网格布局定义 */
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 10px 0;
+}
+
+.work-card {
+    background-color: #f9f9f9;
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.work-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.work-card img {
+    width: 100%;
+    height: auto;
+    max-height: 220px;
+    object-fit: cover;
+}
+
+.work-info {
+    padding: 20px;
+}
+
+.work-info h4 {
+    font-size: 1.1rem;
+    color: var(--secondary-color);
+    margin-bottom: 10px;
+}
+
+.work-info p {
+    font-size: 0.95rem;
+    color: var(--text-dark);
+    line-height: 1.6;
+    white-space: normal;
+    overflow: visible;
+}
+
+/* 技艺详情扩展扩展样式 */
+.skill-list {
+  margin: 15px 0 15px 20px; /* 调整列表外边距 */
+  padding-left: 10px; /* 调整列表内边距 */
+}
+
+.skill-list li {
+    margin-bottom: 8px;
+    line-height: 1.6;
+}
+
+.pattern-grid {
+  display: grid; /* 补充网格布局定义 */
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 10px 0;
+}
+
+.pattern-item {
+    text-align: center;
+    padding: 15px; /* 增加内边距防止内容溢出 */
+    box-sizing: border-box;
+}
+
+.pattern-item img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: var(--border-radius);
+    margin-bottom: 10px;
+}
+
+.pattern-item p {
+    word-wrap: break-word; /* 防止文本溢出修复 */
+}
+
+.craft-cards {
+  display: grid; /* 补充充网格布局定义 */
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 10px 0;
+}
+
+.craft-card {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: var(--border-radius);
+    box-sizing: border-box;
+    word-wrap: break-word;
+}
+
+.craft-card h4 {
+    color: var(--secondary-color);
+    margin-bottom: 10px;
+}
+
+.craft-card p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 8px;
+}
+
+/* 针法细节展示 */
+.technique-detail {
+    margin: 40px 0;
+}
+
+.technique-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); /* 缩小基础宽度适配更多内容 */
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.technique-item {
+    text-align: center;
+    overflow: hidden;
+    border-radius: var(--border-radius);
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+
+    border: 1px solid var(--border-color); /* 添加边框 */
+    padding: 10px; /* 统一内边距 */
+    border-radius: var(--border-radius); /* 统一圆角 */
+    margin: 10px; /* 统一外边距 */
+}
+
+.technique-item img {
+    width: 100%;
+    height: 250px; /* 降低高度适配更多适配 */
+    object-fit: cover;
+    border-radius: var(--border-radius);
+    margin-bottom: 15px;
+    transition: transform 0.3s ease;
+}
+
+.technique-item p {
+    padding: 0 15px 15px;
+    font-size: 1rem;
+    color: var(--text-dark);
+    word-wrap: break-word;
+}
+
+/* 响应式适配 */
+@media (max-width: 1200px) {
+    .content-wrapper {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 992px) {
+    .works-grid, .technique-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .technique-item img {
+        height: 250px;
+    }
+}
+
+@media (max-width: 768px) {
+    .skill-banner {
+        height: 320px;
+        padding: 0 20px;
+    }
+
+    .banner-content h1 {
+        font-size: 2rem;
+    }
+
+    .banner-content p {
+        font-size: 1rem;
+    }
+
+    .skill-tabs {
+        flex-wrap: wrap;
+    }
+
+    .tab-btn {
+        flex: 1 1 50%;
+    }
+
+    .skill-detail {
+        padding: 15px;
+    }
+
+    .craft-cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 576px) {
+    .skill-banner {
+        height: 280px;
+    }
+
+    .banner-content h1 {
+        font-size: 1.6rem;
+        margin-bottom: 15px;
+    }
+
+    .tab-btn {
+        flex: 1 1 100%;
+    }
+
+    .skill-meta {
+        gap: 15px;
+    }
+
+    .skill-meta span {
+        flex-basis: 100%;
+    }
+
+    .technique-item img {
+        height: 200px;
+    }
+}

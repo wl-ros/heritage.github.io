@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>土苗薪火·渝东南韵 - DIY体验·商品商城</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/diy-mall.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <header id="header"></header>
+
+    <!-- 页面主体 -->
+    <main>
+        <!-- DIY体验区域 -->
+        <section class="diy-experience" id="diy-experience">
+            <div class="container">
+                <h2 class="section-title">非遗DIY体验中心</h2>
+                <p class="section-subtitle">亲手体验苗绣、织锦、苗银、花烛技艺，感受传统工艺的独特魅力</p>
+
+                <!-- DIY使用说明 -->
+                <div class="diy-instructions">
+                    <h3>🎨 DIY体验使用说明</h3>
+                    <ol>
+                        <li>选择您想体验的非遗技艺类型（苗绣、织锦、苗银或花烛）</li>
+                        <li>使用左侧工具栏选择不同的工具和参数</li>
+                        <li>在中间画布区域进行创作，可加载右侧模板辅助设计</li>
+                        <li>完成后可保存作品到"我的作品"区域或分享给朋友</li>
+                        <li>每种技艺都有独特的操作方式和技巧，请参考右侧模板</li>
+                    </ol>
+                    <p><strong>提示：</strong> 您可以使用清空画布功能重新开始，或加载模板进行二次创作。</p>
+                </div>
+
+                <!-- DIY类型选择 -->
+                <div class="diy-type">
+                    <div class="type-item active" data-type="embroidery">
+                        <img data-src="assets/images/苗绣体验.jpg" alt="苗绣">
+                        <span>苗绣体验</span>
+                    </div>
+                    <div class="type-item" data-type="weaving">
+                        <img data-src="assets/images/织锦体验.jpg" alt="织锦">
+                        <span>织锦体验</span>
+                    </div>
+                    <div class="type-item" data-type="silver">
+                        <img data-src="assets/images/苗银体验.jpg" alt="苗银">
+                        <span>苗银设计</span>
+                    </div>
+                    <div class="type-item" data-type="candle">
+                        <img data-src="assets/images/花烛体验.jpg" alt="花烛">
+                        <span>花烛创作</span>
+                    </div>
+                </div>
+
+                <!-- DIY操作区 -->
+                <div class="diy-workspace">
+                    <!-- 左侧工具栏 -->
+                    <div class="diy-toolbar">
+                        <h3>工具箱</h3>
+
+                        <!-- 苗绣工具 -->
+                        <div class="tool-group embroidery-tools">
+                            <div class="tool-item">
+                                <h4>选择针法</h4>
+                                <div class="tool-options stitch-options">
+                                    <button class="tool-btn active" data-stitch="flat">平针绣</button>
+                                    <button class="tool-btn" data-stitch="chain">锁链绣</button>
+                                    <button class="tool-btn" data-stitch="seed">打籽绣</button>
+                                    <button class="tool-btn" data-stitch="satin">缎面绣</button>
+                                </div>
+                            </div>
+
+                            <div class="tool-item">
+                                <h4>选择颜色</h4>
+                                <div class="tool-options color-options">
+                                    <button class="color-btn active" data-color="#E63946" style="background-color: #E63946;"></button>
+                                    <button class="color-btn" data-color="#457B9D" style="background-color: #457B9D;"></button>
+                                    <button class="color-btn" data-color="#1D3557" style="background-color: #1D3557;"></button>
+                                    <button class="color-btn" data-color="#F1FAEE" style="background-color: #F1FAEE; border: 1px solid #ddd;"></button>
+                                    <button class="color-btn" data-color="#A8DADC" style="background-color: #A8DADC;"></button>
+                                    <button class="color-btn" data-color="#F72585" style="background-color: #F72585;"></button>
+                                </div>
+                            </div>
+
+                            <div class="tool-item">
+                                <h4>线宽</h4>
+                                <div class="tool-options line-width-options">
+                                    <button class="width-btn active" data-width="2">细</button>
+                                    <button class="width-btn" data-width="4">中</button>
+                                    <button class="width-btn" data-width="6">粗</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 织锦工具 -->
+                        <div class="tool-group weaving-tools" style="display: none;">
+                            <div class="tool-item">
+                                <h4>线类型</h4>
+                                <div class="tool-options thread-options">
+                                    <button class="tool-btn active" data-thread="warp">经线</button>
+                                    <button class="tool-btn" data-thread="weft">纬线</button>
+                                </div>
+                            </div>
+
+                            <div class="tool-item">
+                                <h4>选择颜色</h4>
+                                <div class="tool-options color-options">
+                                    <button class="color-btn active" data-color="#000000" style="background-color: #000000;"></button>
+                                    <button class="color-btn" data-color="#FFD700" style="background-color: #FFD700;"></button>
+                                    <button class="color-btn" data-color="#8B4513" style="background-color: #8B4513;"></button>
+                                    <button class="color-btn" data-color="#FFFFFF" style="background-color: #FFFFFF; border: 1px solid #ddd;"></button>
+                                    <button class="color-btn" data-color="#CD5C5C" style="background-color: #CD5C5C;"></button>
+                                    <button class="color-btn" data-color="#228B22" style="background-color: #228B22;"></button>
+                                </div>
+                            </div>
+
+                            <div class="tool-item">
+                                <h4>密度</h4>
+                                <div class="tool-options density-options">
+                                    <button class="density-btn active" data-density="10">疏</button>
+                                    <button class="density-btn" data-density="20">中</button>
+                                    <button class="density-btn" data-density="30">密</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 苗银工具 -->
+                        <div class="tool-group silver-tools" style="display: none;">
+                            <div class="tool-item">
+                                <h4>设计元素</h4>
+                                <div class="tool-options element-options">
+                                    <button class="tool-btn active" data-element="base">底纹</button>
+                                    <button class="tool-btn" data-element="pattern">图案</button>
+                                    <button class="tool-btn" data-element="border">边框</button>
+                                </div>
+                            </div>
+
+                            <div class="tool-item">
+                                <h4>金属质感</h4>
+                                <div class="tool-options texture-options">
+                                    <button class="texture-btn active" data-texture="smooth">光滑</button>
+                                    <button class="texture-btn" data-texture="hammered">锤纹</button>
+                                    <button class="texture-btn" data-texture="engraved">雕刻</button>
+                                </div>
+                            </div>
+
+                            <div class="tool-item">
+                                <h4>饰品类型</h4>
+                                <div class="tool-options jewelry-options">
+                                    <button class="jewelry-btn active" data-jewelry="pendant">吊坠</button>
+                                    <button class="jewelry-btn" data-jewelry="bracelet">手镯</button>
+                                    <button class="jewelry-btn" data-jewelry="earring">耳环</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 花烛工具 -->
+                        <div class="tool-group candle-tools" style="display: none;">
+                            <div class="tool-item">
+                                <h4>烛体颜色</h4>
+                                <div class="tool-options candle-color-options">
+                                    <button class="candle-color-btn active" data-candle-color="#FFFFFF" style="background-color: #FFFFFF; border: 1px solid #ddd;"></button>
+                                    <button class="candle-color-btn" data-candle-color="#FFEBCD" style="background-color: #FFEBCD;"></button>
+                                    <button class="candle-color-btn" data-candle-color="#FFB6C1" style="background-color: #FFB6C1;"></button>
+                                    <button class="candle-color-btn" data-candle-color="#87CEEB" style="background-color: #87CEEB;"></button>
+                                    <button class="candle-color-btn" data-candle-color="#98FB98" style="background-color: #98FB98;"></button>
+                                </div>
+                            </div>
+
+                            <div class="tool-item">
+                                <h4>装饰元素</h4>
+                                <div class="tool-options decoration-options">
+                                    <button class="decoration-btn active" data-decoration="dragon">龙纹</button>
+                                    <button class="decoration-btn" data-decoration="phoenix">凤纹</button>
+                                    <button class="decoration-btn" data-decoration="flower">花卉</button>
+                                    <button class="decoration-btn" data-decoration="cloud">云纹</button>
+                                </div>
+                            </div>
+
+                            <div class="tool-item">
+                                <h4>花烛尺寸</h4>
+                                <div class="tool-options size-options">
+                                    <button class="size-btn active" data-size="small">小</button>
+                                    <button class="size-btn" data-size="medium">中</button>
+                                    <button class="size-btn" data-size="large">大</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 通用工具 -->
+                        <div class="tool-item common-tools">
+                            <button class="tool-btn full-width" id="clear-canvas">清空画布</button>
+                            <button class="tool-btn full-width" id="save-design">保存作品</button>
+                            <button class="tool-btn full-width" id="share-design">分享作品</button>
+                        </div>
+                    </div>
+
+                    <!-- 中间画布区 -->
+                    <div class="diy-canvas">
+                        <h3>创作画布</h3>
+                        <div class="canvas-container">
+                            <!-- 苗绣画布 -->
+                            <canvas id="embroidery-canvas" width="800" height="600"></canvas>
+                            <!-- 织锦画布 -->
+                            <canvas id="weaving-canvas" width="800" height="600" style="display: none;"></canvas>
+                            <!-- 苗银画布 -->
+                            <canvas id="silver-canvas" width="800" height="600" style="display: none;"></canvas>
+                            <!-- 花烛画布 -->
+                            <canvas id="candle-canvas" width="800" height="600" style="display: none;"></canvas>
+                        </div>
+                        <div class="canvas-tips">
+                            <p>💡 操作提示：选择工具后，在画布上点击/拖动即可创作，支持加载右侧模板辅助设计</p>
+                        </div>
+                    </div>
+
+                    <!-- 右侧模板区 -->
+                    <div class="diy-templates">
+                        <h3>参考模板</h3>
+                        <div class="template-list">
+                            <!-- 模板会根据选择的DIY类型动态显示 -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 作品展示区 -->
+                <div class="diy-works">
+                    <h3 class="section-title">我的作品</h3>
+                    <div id="my-works-list" class="works-list">
+                        <!-- 保存的作品会在这里显示 -->
+                        <div class="empty-works">
+                            <img data-src="images/diy/empty-works.png" alt="暂无作品">
+                            <p>你还没有创作作品，快去画布试试吧！</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 商品商城区域 -->
+        <section class="product-mall" id="product-mall">
+            <div class="container">
+                <h2 class="section-title">非遗文创商城</h2>
+                <p class="section-subtitle">精选苗绣、织锦、苗银、花烛等非遗文创产品，让传统艺术走进日常生活</p>
+
+                <!-- 商品筛选 -->
+                <div class="product-filter">
+                    <div class="filter-group">
+                        <label for="product-type">分类筛选：</label>
+                        <select id="product-type" class="filter-select">
+                            <option value="all">全部商品</option>
+                            <option value="embroidery">苗绣系列</option>
+                            <option value="weaving">织锦系列</option>
+                            <option value="silver">苗银系列</option>
+                            <option value="candle">花烛系列</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="product-price">价格筛选：</label>
+                        <select id="product-price" class="filter-select">
+                            <option value="all">全部价格</option>
+                            <option value="0-100">100元以下</option>
+                            <option value="100-300">100-300元</option>
+                            <option value="300-500">300-500元</option>
+                            <option value="500+">500元以上</option>
+                        </select>
+                    </div>
+                    <div class="search-box">
+                        <input type="text" id="product-search" placeholder="搜索商品名称...">
+                        <button class="search-btn">搜索</button>
+                    </div>
+                </div>
+
+                <!-- 商品列表 -->
+                <div id="product-list" class="product-list">
+                    <!-- 商品会通过JS动态渲染 -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer id="footer"></footer>
+
+    <!-- 模态框 -->
+    <div id="cart-modal" class="modal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>我的购物车</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div id="cart-items" class="cart-items">
+                    <div class="empty-cart" style="text-align: center; padding: 50px 0;">
+                        <img data-src="assets/images/购物车.png" alt="购物车为空">
+                        <p>购物车还是空的，快去挑选商品吧！</p>
+                    </div>
+                </div>
+                <div class="cart-summary">
+                    <div class="cart-total">
+                        <span>总计：</span>
+                        <span id="cart-total-price">¥0.00</span>
+                    </div>
+                    <button class="btn btn-primary checkout-btn" disabled>去结算</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="add-cart-success" class="modal small-modal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <div class="modal-body">
+                <div class="success-icon">✓</div>
+                <h3>加入购物车成功！</h3>
+                <p>商品已添加到购物车</p>
+                <div class="modal-buttons">
+                    <button class="btn btn-secondary close-modal">继续购物</button>
+                    <button class="btn btn-primary go-to-cart">去购物车</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="checkout-success" class="modal small-modal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <div class="modal-body">
+                <div class="success-icon">✓</div>
+                <h3>订单提交成功！</h3>
+                <p>我们将尽快为你发货，请注意查收</p>
+                <button class="btn btn-primary close-modal">确定</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="share-modal" class="modal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>分享你的作品</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="share-qrcode">
+                    <img data-src="images/diy/share-qrcode.png" alt="分享二维码">
+                    <p>扫码分享到微信</p>
+                </div>
+                <div class="share-buttons">
+                    <button class="share-btn wechat">微信好友</button>
+                    <button class="share-btn moments">朋友圈</button>
+                    <button class="share-btn qq">QQ</button>
+                    <button class="share-btn copy">复制链接</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="save-success-modal" class="modal small-modal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <div class="modal-body">
+                <div class="success-icon">✓</div>
+                <h3>作品保存成功！</h3>
+                <p>已添加到"我的作品"展示区</p>
+                <button class="btn btn-primary close-modal">确定</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 引入JS -->
+    <script src="js/utils.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/diy-mall.js"></script>
+</body>
+</html>

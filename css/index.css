@@ -1,0 +1,323 @@
+/* 轮播图区域 */
+.banner {
+    position: relative;
+    height: 550px;
+    overflow: hidden;
+}
+
+.banner-slider {
+    width: 100%;
+    height: 100%;
+}
+
+.banner-item {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 0.8s ease;
+}
+
+.banner-item.active {
+    opacity: 1;
+}
+
+.banner-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.banner-text {
+    position: absolute;
+    top: 50%;
+    left: 10%;
+    transform: translateY(-50%);
+    color: white;
+    max-width: 600px;
+    z-index: 2;
+}
+
+.banner-text h2 {
+    font-size: 2.8rem;
+    margin-bottom: 20px;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+    font-family: "Noto Serif SC", serif;
+}
+
+.banner-text p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+}
+
+/* 轮播图 dots */
+.banner-dots {
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 10px;
+    z-index: 3;
+}
+
+/* 在这里插入轮播图左右切换按钮的样式 */
+.banner-prev, .banner-next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 50px;
+    height: 50px;
+    background-color: rgba(0,0,0,0.3);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    font-size: 1.5rem;
+    cursor: pointer;
+    z-index: 3;
+    transition: background-color 0.3s ease;
+}
+
+.banner-prev {
+    left: 20px;
+}
+
+.banner-next {
+    right: 20px;
+}
+
+.banner-prev:hover, .banner-next:hover {
+    background-color: rgba(0,0,0,0.5);
+}
+
+.dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: rgba(255,255,255,0.5);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.dot.active {
+    background-color: white;
+    width: 25px;
+    border-radius: 6px;
+}
+
+/* 核心价值区域 */
+.core-values {
+    padding: 80px 0;
+    background-color: white;
+}
+
+.values-list {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.value-item {
+    flex: 1;
+    min-width: 300px;
+    padding: 30px;
+    text-align: center;
+}
+
+.value-icon {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 25px;
+    border-radius: 50%;
+    background-color: var(--tertiary-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.value-icon img {
+    width: 45px;
+    height: 45px;
+}
+
+.value-item h3 {
+    font-size: 1.4rem;
+    color: var(--secondary-color);
+    margin-bottom: 15px;
+    font-family: "Noto Serif SC", serif;
+}
+
+.value-item p {
+    color: var(--text-medium);
+    line-height: 1.7;
+}
+
+/* 非遗故事区域 */
+.intangible-culture {
+    padding: 80px 0;
+    background-color: var(--background-color);
+}
+
+.culture-item {
+    display: flex;
+    gap: 50px;
+    margin-bottom: 100px;
+    align-items: center;
+}
+
+.culture-item.reverse {
+    flex-direction: row-reverse;
+}
+
+.culture-content {
+    flex: 1;
+}
+
+.culture-content h3 {
+    font-size: 1.8rem;
+    color: var(--secondary-color);
+    margin-bottom: 25px;
+    font-family: "Noto Serif SC", serif;
+}
+
+.culture-content p {
+    margin-bottom: 20px;
+    color: var(--text-dark);
+    line-height: 1.8;
+}
+
+.culture-content .btn {
+    margin-top: 10px;
+}
+
+.culture-images {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 15px;
+    height: 400px;
+}
+
+.main-img {
+    grid-row: 1 / 3;
+    grid-column: 1 / 2;
+    border-radius: var(--border-radius);
+}
+
+.sub-img {
+    border-radius: var(--border-radius);
+}
+
+/* 响应式适配 */
+@media (max-width: 992px) {
+    .banner {
+        height: 450px;
+    }
+
+    .banner-text h2 {
+        font-size: 2.2rem;
+    }
+
+    .banner-text p {
+        font-size: 1.1rem;
+    }
+
+    .culture-item {
+        flex-direction: column;
+        gap: 30px;
+        margin-bottom: 80px;
+    }
+
+    .culture-item.reverse {
+        flex-direction: column;
+    }
+
+    .culture-images {
+        width: 100%;
+        height: 350px;
+    }
+
+    .feedback-item {
+        flex: 0 0 320px;
+    }
+}
+
+@media (max-width: 768px) {
+    .banner {
+        height: 350px;
+    }
+
+    .banner-text {
+        left: 5%;
+        max-width: 80%;
+    }
+
+    .banner-text h2 {
+        font-size: 1.8rem;
+        margin-bottom: 15px;
+    }
+
+    .banner-text p {
+        font-size: 1rem;
+        margin-bottom: 20px;
+    }
+
+    .core-values, .intangible-culture, .user-feedback {
+        padding: 60px 0;
+    }
+
+    .culture-content h3 {
+        font-size: 1.5rem;
+    }
+
+    .culture-images {
+        height: 280px;
+    }
+
+    .feedback-item {
+        flex: 0 0 280px;
+        padding: 25px;
+    }
+}
+
+@media (max-width: 576px) {
+    .banner {
+        height: 280px;
+    }
+
+    .banner-text h2 {
+        font-size: 1.5rem;
+    }
+
+    .banner-text p {
+        font-size: 0.9rem;
+    }
+
+    .values-list {
+        gap: 20px;
+    }
+
+    .value-item {
+        min-width: 100%;
+    }
+
+    .culture-images {
+        grid-template-columns: 1fr;
+        height: auto;
+    }
+
+    .main-img, .sub-img {
+        grid-row: auto;
+        grid-column: auto;
+        height: 200px;
+    }
+
+    .feedback-item {
+        flex: 0 0 100%;
+    }
+}

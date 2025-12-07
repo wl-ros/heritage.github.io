@@ -1,0 +1,858 @@
+/* DIY体验区域整体样式 */
+.diy-experience {
+    padding: 80px 0;
+    background-color: var(--background-color);
+}
+
+/* DIY类型选择 */
+.diy-type {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 60px;
+    flex-wrap: wrap;
+}
+
+.type-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    cursor: pointer;
+    padding: 20px;
+    border-radius: var(--border-radius);
+    transition: all 0.3s ease;
+}
+
+.type-item.active {
+    background-color: white;
+    border: 1px solid var(--border-color);
+    box-shadow: var(--shadow);
+}
+
+.type-item img {
+    width: 60px;
+    height: 60px;
+}
+
+.type-item span {
+    font-size: 1.1rem;
+    color: var(--secondary-color);
+    font-weight: 500;
+}
+
+/* DIY工作区布局 */
+.diy-workspace {
+    display: flex;
+    gap: 30px;
+    background-color: white;
+    border-radius: var(--border-radius);
+    border: 1px solid var(--border-color);
+    box-shadow: var(--shadow);
+    padding: 30px;
+    margin-bottom: 80px;
+}
+
+/* 左侧工具栏 */
+.diy-toolbar {
+    width: 280px;
+    flex-shrink: 0;
+    background-color: var(--tertiary-color);
+    border-radius: var(--border-radius);
+    padding: 25px;
+}
+
+.diy-toolbar h3 {
+    font-size: 1.3rem;
+    color: var(--secondary-color);
+    margin-bottom: 25px;
+    text-align: center;
+    font-family: "Noto Serif SC", serif;
+}
+
+.tool-group {
+    margin-bottom: 30px;
+}
+
+.tool-item {
+    margin-bottom: 25px;
+}
+
+.tool-item h4 {
+    font-size: 1rem;
+    color: var(--text-dark);
+    margin-bottom: 15px;
+    padding-left: 5px;
+    border-left: 3px solid var(--primary-color);
+}
+
+.tool-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.tool-btn {
+    padding: 8px 12px;
+    border-radius: var(--border-radius);
+    border: 1px solid var(--border-color);
+    background-color: white;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.tool-btn.active {
+    background-color: var(--primary-color);
+    color: white;
+    border-color: var(--primary-color);
+}
+
+.tool-btn:hover:not(.active) {
+    border-color: var(--primary-color);
+    color: var(--primary-color);
+}
+
+.tool-btn.full-width {
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+/* 颜色选择按钮 */
+.color-btn {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.color-btn.active {
+    transform: scale(1.2);
+    box-shadow: 0 0 0 2px white, 0 0 0 4px var(--primary-color);
+}
+
+/* 中间画布区 */
+.diy-canvas {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.diy-canvas h3 {
+    font-size: 1.3rem;
+    color: var(--secondary-color);
+    margin-bottom: 20px;
+    font-family: "Noto Serif SC", serif;
+}
+
+.canvas-container {
+    width: 100%;
+    height: 600px;
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    background-color: #f9f9f9;
+    position: relative;
+}
+
+canvas {
+    background-color: white;
+    width: 100%;
+    height: 100%;
+}
+
+.canvas-tips {
+    margin-top: 15px;
+    font-size: 0.9rem;
+    color: var(--text-medium);
+}
+
+/* 右侧模板区 */
+.diy-templates {
+    width: 280px;
+    flex-shrink: 0;
+    background-color: var(--tertiary-color);
+    border-radius: var(--border-radius);
+    padding: 25px;
+}
+
+.diy-templates h3 {
+    font-size: 1.3rem;
+    color: var(--secondary-color);
+    margin-bottom: 25px;
+    text-align: center;
+    font-family: "Noto Serif SC", serif;
+}
+
+.template-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-height: 600px;
+    overflow-y: auto;
+}
+
+.template-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: white;
+    border-radius: var(--border-radius);
+    padding: 10px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.template-item:hover {
+    transform: translateX(5px);
+    border: 1px solid var(--primary-color);
+}
+
+.template-item img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: var(--border-radius);
+}
+
+.template-item span {
+    font-size: 0.95rem;
+    color: var(--text-dark);
+    flex: 1;
+}
+
+/* 我的作品展示区 */
+.diy-works {
+    padding-top: 40px;
+}
+
+.works-list {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.work-item {
+    width: 220px;
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    background-color: white;
+    border: 1px solid var(--border-color);
+    box-shadow: var(--shadow);
+    transition: all 0.3s ease;
+}
+
+.work-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+}
+
+.work-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.work-info {
+    padding: 15px;
+    text-align: center;
+}
+
+.work-info h4 {
+    font-size: 1rem;
+    color: var(--secondary-color);
+    margin-bottom: 10px;
+}
+
+.work-actions {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.work-actions button {
+    padding: 5px 10px;
+    font-size: 0.85rem;
+}
+
+.empty-works {
+    text-align: center;
+    padding: 60px 0;
+    color: var(--text-medium);
+}
+
+.empty-works img {
+    width: 120px;
+    margin-bottom: 20px;
+    opacity: 0.7;
+}
+
+/* 商品商城区域 */
+.product-mall {
+    padding: 80px 0;
+    background-color: white;
+}
+
+/* 商品筛选 */
+.product-filter {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+    background-color: var(--tertiary-color);
+    border-radius: var(--border-radius);
+}
+
+.filter-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.filter-group label {
+    font-size: 1rem;
+    color: var(--text-dark);
+    font-weight: 500;
+}
+
+.filter-select {
+    padding: 8px 12px;
+    border-radius: var(--border-radius);
+    border: 1px solid var(--border-color);
+    background-color: white;
+    font-size: 0.95rem;
+    color: var(--text-dark);
+    cursor: pointer;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+}
+
+.search-box input {
+    padding: 8px 15px;
+    border-radius: var(--border-radius);
+    border: 1px solid var(--border-color);
+    width: 250px;
+    font-size: 0.95rem;
+}
+
+.search-btn {
+    padding: 8px 15px;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: var(--border-radius);
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.search-btn:hover {
+    background-color: #B91C1C;
+}
+
+/* 商品列表 */
+.product-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.product-item {
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    border: 1px solid var(--border-color);
+    box-shadow: var(--shadow);
+    transition: all 0.3s ease;
+}
+
+.product-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+}
+
+.product-img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.product-info {
+    padding: 20px;
+}
+
+.product-name {
+    font-size: 1.1rem;
+    color: var(--secondary-color);
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+.product-desc {
+    font-size: 0.95rem;
+    color: var(--text-medium);
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.product-price {
+    font-size: 1.2rem;
+    color: var(--primary-color);
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.product-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.product-actions button {
+    flex: 1;
+    text-align: center;
+}
+
+/* 模态框通用样式 */
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1000;
+    display: none;
+}
+
+.modal-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.7);
+    backdrop-filter: blur(2px);
+}
+
+.modal-content {
+    position: relative;
+    background-color: white;
+    border-radius: var(--border-radius);
+    width: 90%;
+    max-width: 800px;
+    margin: 100px auto;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.modal-header {
+    padding: 20px;
+    border-bottom: 1px solid var(--border-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.modal-header h3 {
+    font-size: 1.3rem;
+    color: var(--secondary-color);
+    margin: 0;
+    font-family: "Noto Serif SC", serif;
+}
+
+.close-modal {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: var(--text-medium);
+    transition: color 0.2s ease;
+}
+
+.close-modal:hover {
+    color: var(--primary-color);
+}
+
+.modal-body {
+    padding: 25px;
+}
+
+/* 小模态框 */
+.small-modal .modal-content {
+    max-width: 400px;
+    margin: 200px auto;
+}
+
+.small-modal .modal-body {
+    text-align: center;
+    padding: 30px 25px;
+}
+
+.success-icon {
+    font-size: 3rem;
+    color: #22c55e;
+    margin-bottom: 20px;
+}
+
+.modal-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.modal-buttons button {
+    flex: 1;
+}
+
+/* 购物车模态框 */
+.cart-items {
+    max-height: 400px;
+    overflow-y: auto;
+    margin-bottom: 25px;
+}
+
+.cart-item {
+    display: flex;
+    gap: 15px;
+    padding: 15px 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.cart-item-img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: var(--border-radius);
+}
+
+.cart-item-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.cart-item-name {
+    font-size: 1rem;
+    color: var(--text-dark);
+    margin-bottom: 5px;
+}
+
+.cart-item-price {
+    font-size: 1rem;
+    color: var(--primary-color);
+    font-weight: 500;
+}
+
+.cart-item-quantity {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-right: 10px;
+}
+
+.quantity-btn {
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    border: 1px solid var(--border-color);
+    background-color: white;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    transition: all 0.2s ease;
+}
+
+.quantity-btn:hover {
+    background-color: var(--primary-color);
+    color: white;
+    border-color: var(--primary-color);
+}
+
+.cart-item-quantity span {
+    width: 30px;
+    text-align: center;
+}
+
+.cart-item-remove {
+    background: none;
+    border: none;
+    color: var(--text-medium);
+    cursor: pointer;
+    transition: color 0.2s ease;
+    align-self: center;
+}
+
+.cart-item-remove:hover {
+    color: var(--primary-color);
+}
+
+.cart-summary {
+    padding-top: 20px;
+    border-top: 1px solid var(--border-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cart-total {
+    font-size: 1.2rem;
+    color: var(--text-dark);
+}
+
+.cart-total span:last-child {
+    color: var(--primary-color);
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+.checkout-btn:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+/* 分享模态框 */
+.share-qrcode {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.share-qrcode img {
+    width: 180px;
+    height: 180px;
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+    margin-bottom: 10px;
+}
+
+.share-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.share-btn {
+    padding: 10px 20px;
+    border-radius: var(--border-radius);
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.2s ease;
+}
+
+.share-btn.wechat {
+    background-color: #22c55e;
+    color: white;
+}
+
+.share-btn.moments {
+    background-color: #f59e0b;
+    color: white;
+}
+
+.share-btn.qq {
+    background-color: #3b82f6;
+    color: white;
+}
+
+.share-btn.copy {
+    background-color: var(--secondary-color);
+    color: white;
+}
+
+.share-btn:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+/* 响应式适配 */
+@media (max-width: 1200px) {
+    .diy-workspace {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .diy-toolbar, .diy-templates {
+        width: 100%;
+        max-width: 800px;
+    }
+
+    .template-list {
+        flex-direction: row;
+        max-height: auto;
+        overflow-x: auto;
+        padding-bottom: 10px;
+    }
+
+    .template-item {
+        flex-direction: column;
+        text-align: center;
+        min-width: 120px;
+    }
+}
+
+@media (max-width: 992px) {
+    .diy-experience, .product-mall {
+        padding: 60px 0;
+    }
+
+    .product-filter {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .search-box {
+        width: 100%;
+    }
+
+    .search-box input {
+        width: 100%;
+    }
+
+    .modal-content {
+        margin: 80px auto;
+    }
+
+    .small-modal .modal-content {
+        margin: 150px auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .diy-type {
+        gap: 20px;
+    }
+
+    .type-item {
+        padding: 15px;
+    }
+
+    .type-item img {
+        width: 50px;
+        height: 50px;
+    }
+
+    .canvas-container {
+        height: 400px;
+    }
+
+    .product-list {
+        grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    }
+
+    .product-item {
+        min-width: 220px;
+    }
+
+    .cart-item {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .cart-item-quantity {
+        margin: 10px 0;
+    }
+}
+
+@media (max-width: 576px) {
+    .diy-workspace {
+        padding: 15px;
+    }
+
+    .tool-options {
+        gap: 8px;
+    }
+
+    .tool-btn {
+        padding: 6px 10px;
+        font-size: 0.85rem;
+    }
+
+    .canvas-container {
+        height: 300px;
+    }
+
+    .product-info {
+        padding: 15px;
+    }
+
+    .product-actions {
+        flex-direction: column;
+    }
+
+    .modal-content {
+        margin: 50px auto;
+        max-width: 95%;
+    }
+
+    .modal-header, .modal-body {
+        padding: 15px;
+    }
+}
+
+/* DIY体验增强样式 */
+.diy-instructions {
+    background-color: var(--tertiary-color);
+    border-radius: var(--border-radius);
+    padding: 25px;
+    margin-bottom: 30px;
+    border-left: 4px solid var(--primary-color);
+}
+
+.diy-instructions h3 {
+    color: var(--secondary-color);
+    margin-bottom: 15px;
+    font-family: "Noto Serif SC", serif;
+}
+
+.diy-instructions ol {
+    margin-left: 20px;
+    margin-bottom: 15px;
+}
+
+.diy-instructions li {
+    margin-bottom: 8px;
+    line-height: 1.6;
+}
+
+/* 新增工具组样式 */
+.silver-tools, .candle-tools {
+    display: none;
+}
+
+.texture-btn, .jewelry-btn, .candle-color-btn, .decoration-btn, .size-btn {
+    padding: 8px 12px;
+    border-radius: var(--border-radius);
+    border: 1px solid var(--border-color);
+    background-color: white;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.texture-btn.active, .jewelry-btn.active, .candle-color-btn.active, 
+.decoration-btn.active, .size-btn.active {
+    background-color: var(--primary-color);
+    color: white;
+    border-color: var(--primary-color);
+}
+
+.texture-btn:hover:not(.active), .jewelry-btn:hover:not(.active), 
+.candle-color-btn:hover:not(.active), .decoration-btn:hover:not(.active), 
+.size-btn:hover:not(.active) {
+    border-color: var(--primary-color);
+    color: var(--primary-color);
+}
